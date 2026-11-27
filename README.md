@@ -1,5 +1,3 @@
-```bash
-
 # xc (Advanced SD-WAN CLI)
 xc 是一个基于 Rust 构建的工业级、跨平台命令行工具，专为 SD-WAN 复杂场景下的设备运维而生。它在架构上深度融合了 泛型数据模型、单例模式 与 多协程异步处理 技术，并无缝支持 JumpServer + 多层级跳板机 接入, 支持在 Windows 和 macOS 环境下提供一致的极致运维体验。
 
@@ -100,8 +98,6 @@ OPTIONS:
 
 ARGS:
     <sn>    cpe serial number
-```
-
 ```
 
 ## 技术实现细节
